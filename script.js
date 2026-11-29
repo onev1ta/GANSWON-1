@@ -53,7 +53,7 @@ hero.addEventListener("click", endIntro);
 
 const grid = $("productGrid");
 
-grid.innerHTML = PRODUCTS.map(p => `
+grid.innerHTML = [PRODUCTS[0], ...PRODUCTS.slice(1).sort(() => Math.random() - 0.5)].map(p => `
   <a href="#${p.id}" class="product" data-name="${p.name.replace(/"/g, "")}">
     <div class="product-img"><img src="${p.images[0]}" alt="${p.name.replace(/"/g, "")}"></div>
     <div class="product-info">
