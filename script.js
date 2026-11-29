@@ -31,7 +31,7 @@ const PRODUCTS = [
     images: ["eagl.png", "eagl-packed.jpg"],
     color: "TEAL",
     details: "Teal canvas tote with the distressed red 간손원 seal and GANSWON printed underneath. Black carry handles."
-  }, { id: "camo-zip", name: '"간손원" ZIP HOODIE', price: 180, images: ["camo-zip.png", "ganswon-set.jpg"], color: "GREY CAMO", details: "Heavyweight grey camo zip-up with the distressed red 간손원 seal across the front. Raw-edge hem and cuffs." }, { id: "wabisabi-pant", name: '"WABI-SABI" PANT', price: 160, images: ["wabisabi-pant.png", "ganswon-set.jpg"], color: "BLACK", details: "Black sweatpants with red hand-drawn GANSWON panels, the 간손원 · NO.46 seal and WABI-SABI · PERFECTLY IMPERFECT on the leg. Cinched hem." }
+  }, { id: "camo-zip", name: '"간손원" ZIP HOODIE', price: 180, images: ["camo-zip.png", "ganswon-set.jpg"], color: "GREY CAMO", details: "Heavyweight grey camo zip-up with the distressed red 간손원 seal across the front. Raw-edge hem and cuffs." }, { id: "you-v-you-pant", name: '"YOU V YOU" PANT', price: 160, images: ["you-v-you-pant.png", "you-v-you-pant-cinched.png", "you-v-you-graphics.jpg"], color: "BLACK", details: "No.40. Black sweatpants with red hand-drawn GANSWON panels, the 간손원 · NO.46 seal, WABI-SABI · PERFECTLY IMPERFECT and the YOU V YOU boxers with 101 on the leg. Drawstring hem: wear it open or cinched." }
 ];
 
 const FREE_SHIPPING_OVER = 200;
