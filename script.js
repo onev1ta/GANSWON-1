@@ -651,7 +651,7 @@ requestAnimationFrame(tickStopwatch);
     i = (n + count) % count;
     track.style.transform = "translateX(" + (-100 * i) + "%)";
   }
-  function restart() { clearInterval(timer); timer = setInterval(() => go(i + 1), 4000); }
+  function restart() { clearInterval(timer); timer = setInterval(() => go(i + 1), 3000); }
   $("bcPrev").addEventListener("click", () => { go(i - 1); restart(); });
   $("bcNext").addEventListener("click", () => { go(i + 1); restart(); });
   let sx = 0, moved = false;
